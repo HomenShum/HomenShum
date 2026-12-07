@@ -16,6 +16,8 @@ I build the evidence layer that makes agent work checkable.<br>
 
 ### Build or adopt a project
 
+[Explore my skill graph](https://homenshum.github.io/skills/) to see how capabilities connect to public projects.
+
 For developers and coding agents, start with the job you need to finish:
 
 | Your task | Start here |
